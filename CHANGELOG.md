@@ -7,6 +7,22 @@ The format is based on
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [10.0.0](https://github.com/terraform-google-modules/terraform-google-bastion-host/compare/v9.0.0...v10.0.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** Update Terraform terraform-google-modules/vm/google to v15 ([#245](https://github.com/terraform-google-modules/terraform-google-bastion-host/issues/245))
+
+### Features
+
+* **deps:** Update Terraform Google Provider to v8 ([#249](https://github.com/terraform-google-modules/terraform-google-bastion-host/issues/249)) ([f7aa539](https://github.com/terraform-google-modules/terraform-google-bastion-host/commit/f7aa539c4a0a4be17ee04eef006cd965ef9849ef))
+
+
+### Bug Fixes
+
+* **deps:** Update Terraform terraform-google-modules/vm/google to v15 ([#245](https://github.com/terraform-google-modules/terraform-google-bastion-host/issues/245)) ([9e213c1](https://github.com/terraform-google-modules/terraform-google-bastion-host/commit/9e213c1e7022e9e4830528fc04df763002874d44))
+
 ## [9.0.0](https://github.com/terraform-google-modules/terraform-google-bastion-host/compare/v8.0.0...v9.0.0) (2025-09-23)
 
 
